@@ -22,6 +22,7 @@
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0283-move-zeroes](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0283-move-zeroes) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1480-running-sum-of-1d-array](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/1480-running-sum-of-1d-array) |
@@ -54,4 +55,8 @@
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/1672-richest-customer-wealth) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
