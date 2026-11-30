@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0412-fizz-buzz) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/1512-number-of-good-pairs) |
@@ -23,6 +24,7 @@
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0268-missing-number](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0283-move-zeroes) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -37,11 +39,13 @@
 ## Hash Table
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
@@ -61,4 +65,12 @@
 | ------- |
 | [0125-valid-palindrome](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0283-move-zeroes) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
