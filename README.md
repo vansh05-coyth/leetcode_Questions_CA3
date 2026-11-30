@@ -26,6 +26,7 @@
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1480-running-sum-of-1d-array](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/1512-number-of-good-pairs) |
+| [1672-richest-customer-wealth](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/1929-concatenation-of-array) |
 ## Prefix Sum
 |  |
@@ -49,4 +50,8 @@
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
