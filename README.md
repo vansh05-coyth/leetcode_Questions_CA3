@@ -25,6 +25,7 @@
 | ------- |
 | [0015-3sum](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0015-3sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0217-contains-duplicate](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0283-move-zeroes) |
@@ -42,6 +43,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/1512-number-of-good-pairs) |
@@ -49,6 +51,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0015-3sum) |
+| [0217-contains-duplicate](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/vansh05-coyth/leetcode_Questions_CA3/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
